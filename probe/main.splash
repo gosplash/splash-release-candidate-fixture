@@ -1,2 +1,10 @@
 module verification_probe
-fn main() { println("01234567890123456789012345678901") }
+type Pair { left: Int
+    right: Int
+}
+fn total(p: Pair) -> Int { return p.left + p.right }
+fn main() {
+    let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
+    println(total(parts[0]))
+}
+fn dormant(cb: fn(Int) -> Int) -> Int { return cb(42) }
