@@ -1,10 +1,10 @@
 module verification_probe
-fn fault() -> Bool {
-    let zero = 0
-    return 1 / zero == 0
+type Pair { left: Int
+    right: Int
 }
-fn pick() -> Int {
-    if true && fault() { return 0 }
-    return 42
+fn total(p: Pair) -> Int { return p.left + p.right }
+fn main() {
+    let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
+    println("before")
+    println(total(parts[2]))
 }
-fn main() { println(pick()) }
