@@ -4,7 +4,7 @@ fn fault() -> Bool {
     return 1 / zero == 0
 }
 fn pick() -> Int {
-    if false && fault() { return 0 }
+    if true && fault() { return 0 }
     return 42
 }
 fn main() { println(pick()) }
