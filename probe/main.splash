@@ -1,0 +1,9 @@
+module verification_probe
+type Pair { left: Int
+    right: Int
+}
+fn total(p: Pair) -> Int { return p.left + p.right }
+fn main() {
+    let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
+    println(total(parts[0]))
+}

@@ -1,0 +1,1 @@
+Public synthetic closed-lane acceptance fixture.
