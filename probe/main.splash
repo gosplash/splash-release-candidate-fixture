@@ -1,4 +1,4 @@
-module comparison_probe
+module verification_probe
 type Pair { left: Int
     right: Int
 }
