@@ -1,2 +1,5 @@
 module verification_probe
-fn main() { let items = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 42] println(items[15]) }
+fn step3() -> Int { return 42 }
+fn step2() -> Int { return step3() }
+fn step1() -> Int { return step2() }
+fn main() { println(step1()) }
