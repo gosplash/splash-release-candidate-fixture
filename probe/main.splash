@@ -1,13 +1,10 @@
 module verification_probe
 type Pair { left: Int
     right: Int
+    tag: Int
 }
-fn add(a: Int, b: Int) -> Int { return a + b }
-fn total(p: Pair) -> Int {
-    if p.left < p.right { return add(p.left, p.right) }
-    return add(p.right, p.left)
-}
+fn total(p: Pair) -> Int { return p.left + p.right }
 fn main() {
-    let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
+    let parts = [Pair { left: 19, right: 23, tag: 99 }, Pair { left: 1, right: 1, tag: 5 }]
     println(total(parts[0]))
 }
