@@ -1,6 +1,2 @@
 module verification_probe
-fn step4() -> Int { return 42 }
-fn step3() -> Int { return step4() }
-fn step2() -> Int { return step3() }
-fn step1() -> Int { return step2() }
-fn main() { println(step1()) }
+fn main() { println("0123456789012345678901234567890") }
