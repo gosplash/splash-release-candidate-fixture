@@ -1,4 +1,4 @@
-module verification_probe
+module comparison_probe
 type Pair { left: Int
     right: Int
 }
@@ -7,4 +7,3 @@ fn main() {
     let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
     println(total(parts[0]))
 }
-fn dormant(cb: fn(Int) -> Int) -> Int { return cb(42) }
