@@ -1,3 +1,4 @@
 module verification_probe
-fn total() -> Int { return 28 + 13 }
+use companion
+fn total() -> Int { return 28 + 14 }
 fn main() { println(total()) }
