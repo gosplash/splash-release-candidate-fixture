@@ -1,0 +1,2 @@
+module companion
+fn available() -> Int { return 42 }
