@@ -1,10 +1,2 @@
 module verification_probe
-type Pair { left: Int
-    right: Int
-}
-fn total(p: Pair) -> Int { return p.left + p.right }
-fn main() {
-    let parts = [Pair { left: 19, right: 23 }, Pair { left: 1, right: 1 }]
-    println("before")
-    println(total(parts[2]))
-}
+fn main() { let items = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 42] println(items[14]) }
