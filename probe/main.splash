@@ -1,3 +1,0 @@
-module verification_probe
-fn divide(n: Int) -> Int { return 42 / n }
-fn main() { println(divide(0)) }
