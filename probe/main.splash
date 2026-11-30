@@ -1,0 +1,2 @@
+module verification_probe
+fn main() { println(6 * 7) }
