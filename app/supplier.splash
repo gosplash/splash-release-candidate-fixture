@@ -1,5 +1,5 @@
 module supplier
 
-fn plan() -> Int {
+fn plan() needs DB.read -> Int {
     return 17
 }
