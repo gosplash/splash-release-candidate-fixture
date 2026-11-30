@@ -6,7 +6,5 @@ fn total() -> Int {
 }
 
 agent fn preview() needs DB.read -> Int {
-    return supplier.plan()
+    return 17
 }
-
-fn deferred(cb: fn() -> Int) -> Int { return cb() }
