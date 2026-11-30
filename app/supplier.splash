@@ -1,0 +1,5 @@
+module supplier
+
+fn plan() -> Int {
+    return 17
+}

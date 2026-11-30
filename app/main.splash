@@ -1,0 +1,6 @@
+module warehouse
+use inventory
+
+fn main() {
+    println(inventory.total())
+}
