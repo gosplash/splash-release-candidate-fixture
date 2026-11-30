@@ -1,3 +1,2 @@
 module verification_probe
-use std/inventory as inventory
-fn main() { println(42) }
+fn main() { println(6 * 7) }
