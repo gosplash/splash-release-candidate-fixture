@@ -2,7 +2,7 @@ module inventory
 use supplier
 
 fn total() -> Int {
-    return 11 + 7
+    return 11 + 6
 }
 
 agent fn preview() needs DB.read -> Int {
