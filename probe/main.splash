@@ -1,2 +1,2 @@
 module verification_probe
-fn main() { println(6 * 7) }
+fn main() { println(21 + 21) }
