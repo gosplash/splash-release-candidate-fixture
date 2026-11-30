@@ -6,5 +6,5 @@ fn total() -> Int {
 }
 
 agent fn preview() needs DB.read -> Int {
-    return 17
+    return supplier.plan()
 }
